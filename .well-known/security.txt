@@ -1,0 +1,4 @@
+Contact: https://bamboopulp.com/inquiry.html
+Expires: 2027-12-13T00:00:00Z
+Preferred-Languages: en
+Canonical: https://bamboopulp.com/.well-known/security.txt
