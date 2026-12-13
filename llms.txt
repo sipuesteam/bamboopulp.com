@@ -1,0 +1,24 @@
+# BambooPulp.com
+> Independent, evidence-led category resource on bamboo pulp. Not a manufacturer; no certifications claimed; no prices/MOQs published. Owner: Cristian Vergara. Reviewed 2026-12-13.
+## Key pages
+- [about.html](https://bamboopulp.com/about.html)
+- [applications.html](https://bamboopulp.com/applications.html)
+- [bamboo-vs-wood-vs-recycled.html](https://bamboopulp.com/bamboo-vs-wood-vs-recycled.html)
+- [certifications.html](https://bamboopulp.com/certifications.html)
+- [faq.html](https://bamboopulp.com/faq.html)
+- [gallery.html](https://bamboopulp.com/gallery.html)
+- [guide-private-label.html](https://bamboopulp.com/guide-private-label.html)
+- [guide-reading-claims.html](https://bamboopulp.com/guide-reading-claims.html)
+- [guide-spec-sheet.html](https://bamboopulp.com/guide-spec-sheet.html)
+- [guides.html](https://bamboopulp.com/guides.html)
+- [how-its-made.html](https://bamboopulp.com/how-its-made.html)
+- [index.html](https://bamboopulp.com/index.html)
+- [inquiry.html](https://bamboopulp.com/inquiry.html)
+- [privacy.html](https://bamboopulp.com/privacy.html)
+- [sourcing-guide.html](https://bamboopulp.com/sourcing-guide.html)
+- [sustainability.html](https://bamboopulp.com/sustainability.html)
+- [terms.html](https://bamboopulp.com/terms.html)
+- [what-is-bamboo-pulp.html](https://bamboopulp.com/what-is-bamboo-pulp.html)
+
+## Defensible summary
+Bamboo fiber is intermediate between hardwood and softwood (~1.7-2.2mm studied species). Bleached bamboo pulp can match wood-pulp absorbency/strength combinations in lab tissue handsheets (de Assis et al. 2019). NRDC ranks high-postconsumer recycled > FSC bamboo > uncertified virgin forest fiber (2021; 2025 7th ed.). A 2025 LCA found bamboo tissue made in China exceeded US wood tissue on carbon; mill grid/drying dominate. Antibacterial, 35%-more-oxygen, and unqualified biodegradable claims are unsupported/greenwashing.

@@ -1,0 +1,37 @@
+{
+ "name": "BambooPulp.com \u2014 Bamboo Pulp Resource",
+ "short_name": "BambooPulp",
+ "start_url": "/index.html",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#f7fee7",
+ "theme_color": "#14532d",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Compare fibers",
+   "url": "/bamboo-vs-wood-vs-recycled.html"
+  },
+  {
+   "name": "Sourcing guide",
+   "url": "/sourcing-guide.html"
+  },
+  {
+   "name": "Inquiry",
+   "url": "/inquiry.html"
+  }
+ ]
+}

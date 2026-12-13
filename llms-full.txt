@@ -1,0 +1,37 @@
+# BambooPulp.com
+> Independent, evidence-led category resource on bamboo pulp. Not a manufacturer; no certifications claimed; no prices/MOQs published. Owner: Cristian Vergara. Reviewed 2026-12-13.
+## Key pages
+- [about.html](https://bamboopulp.com/about.html)
+- [applications.html](https://bamboopulp.com/applications.html)
+- [bamboo-vs-wood-vs-recycled.html](https://bamboopulp.com/bamboo-vs-wood-vs-recycled.html)
+- [certifications.html](https://bamboopulp.com/certifications.html)
+- [faq.html](https://bamboopulp.com/faq.html)
+- [gallery.html](https://bamboopulp.com/gallery.html)
+- [guide-private-label.html](https://bamboopulp.com/guide-private-label.html)
+- [guide-reading-claims.html](https://bamboopulp.com/guide-reading-claims.html)
+- [guide-spec-sheet.html](https://bamboopulp.com/guide-spec-sheet.html)
+- [guides.html](https://bamboopulp.com/guides.html)
+- [how-its-made.html](https://bamboopulp.com/how-its-made.html)
+- [index.html](https://bamboopulp.com/index.html)
+- [inquiry.html](https://bamboopulp.com/inquiry.html)
+- [privacy.html](https://bamboopulp.com/privacy.html)
+- [sourcing-guide.html](https://bamboopulp.com/sourcing-guide.html)
+- [sustainability.html](https://bamboopulp.com/sustainability.html)
+- [terms.html](https://bamboopulp.com/terms.html)
+- [what-is-bamboo-pulp.html](https://bamboopulp.com/what-is-bamboo-pulp.html)
+
+## Defensible summary
+Bamboo fiber is intermediate between hardwood and softwood (~1.7-2.2mm studied species). Bleached bamboo pulp can match wood-pulp absorbency/strength combinations in lab tissue handsheets (de Assis et al. 2019). NRDC ranks high-postconsumer recycled > FSC bamboo > uncertified virgin forest fiber (2021; 2025 7th ed.). A 2025 LCA found bamboo tissue made in China exceeded US wood tissue on carbon; mill grid/drying dominate. Antibacterial, 35%-more-oxygen, and unqualified biodegradable claims are unsupported/greenwashing.
+
+## Sources
+- de Assis et al. (2019), Comparison of wood and non-wood market pulps for tissue paper application, BioResources 14(3): https://bioresources.cnr.ncsu.edu/resources/comparison-of-wood-and-non-wood-market-pulps-for-tissue-paper-application/
+- Bytomski et al. (2024), Water absorption of commercial and laboratory tissue sheets, BioResources 19(4): https://bioresources.cnr.ncsu.edu/resources/water-absorption-of-commercial-and-laboratory-tissue-sheets/
+- NRDC (2021), The Issue with Tissue scorecard: https://www.nrdc.org/sites/default/files/issue-with-tissue-2021-scorecard.pdf
+- NRDC (2025), The Issue with Tissue, seventh edition: https://www.nrdc.org/sites/default/files/2025-11/Issue_with_Tissue_SC_FS_25-12-A_03_locked.pdf
+- FAO (2021), Putting bamboo on the map (FRA 2020 bamboo area): https://www.fao.org/forest-monitoring/news-and-events/news/news-detail/Putting-bamboo-on-the-map/en
+- FTC, How to Avoid Bamboozling Your Customers (bamboo textile labeling guidance): https://www.ftc.gov/business-guidance/resources/how-avoid-bamboozling-your-customers
+- FTC (2022), Kohl’s / Walmart bamboo marketing penalties: https://www.ftc.gov/news-events/news/press-releases/2022/04/ftc-uses-penalty-offense-authority-seek-largest-ever-civil-penalty-bogus-bamboo-marketing-kohls
+- Xi & Qin (2013), Antibacterial performance of natural bamboo fiber, BioResources 8(4): https://bioresources.cnr.ncsu.edu/BioRes_08/BioRes_08_4_6501_Xi_Qin_Antibacterial_Perform_Natural_Bamboo_Fiber_4310.pdf
+- FSC, How the FSC system works: https://fsc.org/en/how-the-fsc-system-works
+- PEFC, What is certification: https://www.pefc.org/what-we-do/our-approach/what-is-certification
+- USDA BioPreferred, Product certification: https://www.rd.usda.gov/programs-services/biopreferred-program/about-biopreferred/product-certification
